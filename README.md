@@ -58,6 +58,8 @@ currency-converter/
 ```powershell
 node -v
 npm -v
+npm install
+npm run build
 npm ci
 npm run dev
 ```
@@ -69,9 +71,10 @@ npm run dev
 
 ### ทดสอบและ build
 ```powershell
-npm test
+npm install
 npm run build
 npm run preview
+npm run dev 
 ```
 
 เปิด http://localhost:4173 หลัง build แล้ว

@@ -169,7 +169,8 @@ VITE_API_URL=http://localhost:8080
 ```
 จากนั้น:
 ```powershell
-npm ci
+npm install
+npm run build
 npm run dev
 ```
 
